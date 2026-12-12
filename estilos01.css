@@ -188,10 +188,10 @@
 @keyframes movimiento {
     0%{}
     50%{
-        transform: translateX(1024px);
+        transform: translateY(1024px);
     }
     100%{
-        transform: translateX(0px);
+        transform: translateY(0px);
     }
 }
 @keyframes ojo {
